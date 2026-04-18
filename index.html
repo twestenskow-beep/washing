@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Elite Window Washing - Professional Window Cleaning in Parker, CO" />
+        <meta name="author" content="Tanner Westenskow" />
+        <title>Elite Window Washing | Start Bootstrap Agency Theme</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            /* Custom Brand Overrides */
+            :root {
+                --bs-primary: #cc0000; /* Red Accent */
+                --primary-blue: #003366;
+            }
+            .btn-primary {
+                --bs-btn-bg: #cc0000;
+                --bs-btn-border-color: #cc0000;
+                --bs-btn-hover-bg: #a30000;
+                --bs-btn-hover-border-color: #a30000;
+            }
+            #mainNav {
+                background-color: var(--primary-blue);
+            }
+            header.masthead {
+                /* Updated Masthead Background to use the business logo */
+                background-image: linear-gradient(rgba(0, 51, 102, 0.85), rgba(0, 51, 102, 0.85)), url('assets/img/logo.png');
+                background-repeat: no-repeat;
+                background-attachment: scroll;
+                background-position: center center;
+                background-size: contain; /* Changed to contain to show the full logo clearly */
+                padding-top: 10.5rem;
+                padding-bottom: 6rem;
+            }
+            .navbar-brand img {
+                height: 40px;
+                margin-right: 10px;
+            }
+            .text-primary {
+                color: #cc0000 !important;
+            }
+            .bg-primary {
+                background-color: #cc0000 !important;
+            }
+            /* Team Section Styles (from Agency Theme) */
+            .team-member {
+                margin-bottom: 3rem;
+                text-align: center;
+            }
+            .team-member img {
+                width: 14rem;
+                height: 14rem;
+                border: 0.5rem solid rgba(0, 0, 0, 0.1);
+                object-fit: cover;
+                object-position: center top;
+            }
+            /* Specific zoom for Ethan's photo */
+            .team-ethan img {
+                object-fit: cover;
+                object-position: center 20%;
+                transform: scale(1.4);
+            }
+            .team-ethan {
+                overflow: hidden;
+                border-radius: 50%;
+                width: 14rem;
+                height: 14rem;
+                margin: 0 auto;
+                border: 0.5rem solid white; /* Matches white background */
+                background-color: white;
+            }
+            .team-ethan img {
+                width: 100%;
+                height: 100%;
+                border: none;
+            }
+            .team-member h4 {
+                margin-top: 1.5rem;
+                margin-bottom: 0;
+            }
+            /* Contact Section Styles (from Agency Theme) */
+            section#contact {
+                background-color: #212529;
+                background-image: url("https://startbootstrap.github.io/startbootstrap-agency/assets/img/map-image.png");
+                background-repeat: no-repeat;
+                background-position: center;
+            }
+            section#contact .section-heading {
+                color: #fff;
+            }
+            section#contact form#contactForm .form-group {
+                margin-bottom: 1.5rem;
+            }
+            section#contact form#contactForm .form-group input,
+            section#contact form#contactForm .form-group textarea {
+                padding: 1.25rem;
+            }
+            section#contact form#contactForm .form-group input.form-control {
+                height: auto;
+            }
+            section#contact form#contactForm .form-group-textarea {
+                height: 100%;
+            }
+            section#contact form#contactForm .form-group-textarea textarea {
+                height: 100%;
+                min-height: 10rem;
+            }
+            section#contact form#contactForm p.help-block {
+                margin: 0;
+            }
+            section#contact form#contactForm .form-control:focus {
+                border-color: #cc0000;
+                box-shadow: none;
+            }
+            section#contact form#contactForm ::-webkit-input-placeholder {
+                font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+                font-weight: 700;
+                color: #ced4da;
+            }
+            /* Services Logo Replacement styling */
+            .services-logo-replace {
+                max-width: 180px;
+                margin: 0 auto 1.5rem;
+                display: block;
+            }
+        </style>
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                <a class="navbar-brand" href="#page-top">
+                    <img src="assets/img/logo.png" alt="Elite Window Washing Logo">
+                    Elite Window Washing
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="estimator.html">Price Estimator</a></li>
+                        <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Masthead-->
+        <header class="masthead">
+            <div class="container">
+                <div class="masthead-subheading">Sparkling views from your home</div>
+                <div class="masthead-heading text-uppercase">Elite Window Washing</div>
+                <a class="btn btn-primary btn-xl text-uppercase" href="estimator.html">Get a Free Estimate</a>
+            </div>
+        </header>
+        <!-- Services-->
+        <section class="page-section" id="services">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Our Services</h2>
+                    <h3 class="section-subheading text-muted">Professional window cleaning starting at just $4 per window.</h3>
+                </div>
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-tint fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Streak-Free Wash</h4>
+                        <p class="text-muted">Applying specialized cleaning solution and washing for a crystal clear finish every time.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-th fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Screen Care</h4>
+                        <p class="text-muted">Careful screen removal, deep cleaning, and re-attachment included in our premium service.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-check-circle fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Satisfaction</h4>
+                        <p class="text-muted">We don't leave until you are 100% satisfied. Your home's appearance is our top priority.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section (Exact Agency Style) -->
+        <section class="page-section bg-light" id="team">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Our Amazing Team</h2>
+                    <h3 class="section-subheading text-muted">Meet the professionals behind the clear views.</h3>
+                </div>
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle" src="assets/img/tanner.jpg" alt="Tanner Westenskow" />
+                            <h4>Tanner Westenskow</h4>
+                            <p class="text-muted">Founder & Lead Technician</p>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Tanner Westenskow Twitter Profile"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Tanner Westenskow Facebook Profile"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Tanner Westenskow LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle" src="assets/img/easton.jpg" alt="Easton" />
+                            <h4>Easton</h4>
+                            <p class="text-muted">Team Member</p>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Easton Twitter Profile"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Easton Facebook Profile"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Easton LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle" src="assets/img/dane.jpg" alt="Dane" />
+                            <h4>Dane</h4>
+                            <p class="text-muted">Team Member</p>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Dane Twitter Profile"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Dane Facebook Profile"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Dane LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="team-member">
+                            <div class="team-ethan">
+                                <img src="assets/img/ethan.jpg" alt="Ethan" />
+                            </div>
+                            <h4>Ethan</h4>
+                            <p class="text-muted">Team Member</p>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Ethan Twitter Profile"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Ethan Facebook Profile"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Ethan LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center"><p class="large text-muted">We take pride in our work and ensure every customer receives the Elite treatment.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="page-section" id="testimonials">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">What Our Neighbors Say</h2>
+                    <h3 class="section-subheading text-muted">Real reviews from local Parker residents.</h3>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="team-member">
+                            <i class="fas fa-quote-left fa-3x text-primary mb-3"></i>
+                            <p class="large text-muted fst-italic">"My windows were so clean a bird flew into them."</p>
+                            <h4>Scott Thomas</h4>
+                            <p class="text-muted">Parker Resident</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="team-member">
+                            <i class="fas fa-quote-left fa-3x text-primary mb-3"></i>
+                            <p class="large text-muted fst-italic">"Woke up this morning to some sparkly clean windows. Elite Window Washing = 5 stars!"</p>
+                            <h4>Tiffany Anderson</h4>
+                            <p class="text-muted">Local Customer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section (Exact Agency Style) -->
+        <section class="page-section" id="contact">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Contact Us</h2>
+                    <h3 class="section-subheading text-muted">Ready for a free quote? Send us a message!</h3>
+                </div>
+                <form id="contactForm">
+                    <div class="row align-items-stretch mb-5">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <!-- Name input-->
+                                <input class="form-control" id="name" type="text" placeholder="Your Name *" required />
+                            </div>
+                            <div class="form-group">
+                                <!-- Email address input-->
+                                <input class="form-control" id="email" type="email" placeholder="Your Email *" required />
+                            </div>
+                            <div class="form-group mb-md-0">
+                                <!-- Phone number input-->
+                                <input class="form-control" id="phone" type="tel" placeholder="Your Phone *" required />
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group form-group-textarea mb-md-0">
+                                <!-- Message input-->
+                                <textarea class="form-control" id="message" placeholder="Your Message *" required></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Submit Button-->
+                    <div class="text-center"><button class="btn btn-primary btn-xl text-uppercase" id="submitButton" type="submit">Send Message</button></div>
+                </form>
+                <div class="text-center mt-5 text-white">
+                    <p class="large">Or call/text us directly at:</p>
+                    <a href="tel:3038821255" class="h3 text-white text-decoration-none">303-882-1255</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer-->
+        <footer class="footer py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 text-lg-start">Copyright &copy; Elite Window Washing 2026</div>
+                    <div class="col-lg-4 my-3 my-lg-0">
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a class="link-dark text-decoration-none me-3" href="#!">Privacy Policy</a>
+                        <a class="link-dark text-decoration-none" href="#!">Terms of Use</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
